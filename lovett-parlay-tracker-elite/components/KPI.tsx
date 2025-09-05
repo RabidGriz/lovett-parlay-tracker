@@ -1,0 +1,1 @@
+type KPIProps={label:string;value:string|number};export default function KPI({label,value}:KPIProps){return(<div className='card'><h3>{label}</h3><div className='kpi-value'>{value}</div></div>);}
